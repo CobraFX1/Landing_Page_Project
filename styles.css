@@ -18,15 +18,12 @@ body{
 .hero-sub {
     font-size: 18px;
     color: #F9FAF8;
+    margin-bottom: 15px;
 }
 button, .cta{
     background-color: #3882F6;
 }
-.info-head{
-    font-size: 36px;
-    color: #1F2937;
-    font-weight: 900;
-}
+
 .quote-container {
     background-color: #E5E7EB;
     font-size: 36px;
@@ -61,13 +58,14 @@ button, .cta{
 .hero-container {
     margin: 80px 0px;
     display: flex;
+    justify-content: space-between;
 }
 .hero-subcontainer {
-    flex:1;
+    width: 400px;
 }
 .hero-img {
     background-color: #B2BEB5;
-    flex:1;
+    width: 300px;
     display: flex;
 }
 .hero-img p {
@@ -83,4 +81,33 @@ button {
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+.ran-container{
+    height: 300px;
+}
+.max-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+.info-head{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px;
+}
+.mini-container {
+    height: 180px;
+    width: 140px;
+}
+.img-box {
+    border : 2px solid blue;
+    border-radius: 8px;
+    width: 100%;
+    height:150px;
+    margin-bottom: 5px;
 }
