@@ -23,14 +23,6 @@ body{
 button, .cta{
     background-color: #3882F6;
 }
-
-.quote-container {
-    background-color: #E5E7EB;
-    font-size: 36px;
-    color: #1F2937;
-    font-weight: 300;
-}
-
 /* Navigation design */
 .nav ul {
     color: white;
@@ -84,11 +76,12 @@ button {
 }
 
 .ran-container{
-    height: 300px;
+    height: 400px;
+    padding: 100px;
 }
 .max-container {
     display: flex;
-    gap: 30px;
+    gap: 50px;
     justify-content: center;
 }
 .info-head{
@@ -110,4 +103,23 @@ button {
     width: 100%;
     height:150px;
     margin-bottom: 5px;
+}
+.quote-container{
+    background-color: #E5E7EB;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    height: 700px;
+    display:flex;
+}
+.big-container {
+    margin: auto;
+    width: 780px;
+    height: 300px;
+}
+
+.mini-text {
+    font-size: 30px;
+    font-weight: 700;
+    text-align: right;
 }
