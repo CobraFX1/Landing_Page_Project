@@ -1,0 +1,29 @@
+body{
+    font-family: 'Roboto';
+}
+.header {
+    background-color: #1F2937;
+}
+.hero-main {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+.hero-sub {
+    font-size: 18px;
+    color: #F9FAF8;
+}
+button, .cta{
+    color: #3882F6;
+}
+.info-head{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+.quote-container {
+    background-color: #E5E7EB;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+}
